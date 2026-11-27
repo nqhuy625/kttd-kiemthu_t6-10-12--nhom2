@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "session_id": "085b5fac-e9c9-40a8-a6f2-339718989307",
+  "before": {
+    "mode": "GRID",
+    "area_width": 1080,
+    "data": {
+      "Sauce Labs Backpack": "$29.99",
+      "Sauce Labs Bike Light": "$9.99"
+    },
+    "cards": [
+      {
+        "name": "Sauce Labs Backpack",
+        "price": "$29.99",
+        "location": {
+          "x": 28,
+          "y": 508
+        },
+        "size": {
+          "height": 1126,
+          "width": 501
+        }
+      },
+      {
+        "name": "Sauce Labs Bike Light",
+        "price": "$9.99",
+        "location": {
+          "x": 557,
+          "y": 508
+        },
+        "size": {
+          "height": 1126,
+          "width": 501
+        }
+      }
+    ]
+  },
+  "catalog_before": {
+    "Sauce Labs Backpack": "$29.99",
+    "Sauce Labs Bike Light": "$9.99",
+    "Sauce Labs Bolt T-Shirt": "$15.99",
+    "Sauce Labs Fleece Jacket": "$49.99",
+    "Sauce Labs Onesie": "$7.99",
+    "Test.allTheThings() T-Shirt (Red)": "$15.99"
+  },
+  "after": {
+    "mode": "LIST",
+    "area_width": 1080,
+    "data": {
+      "Sauce Labs Backpack": "$29.99",
+      "Sauce Labs Bike Light": "$9.99"
+    },
+    "cards": [
+      {
+        "name": "Sauce Labs Backpack",
+        "price": "$29.99",
+        "location": {
+          "x": 28,
+          "y": 508
+        },
+        "size": {
+          "height": 341,
+          "width": 1025
+        }
+      },
+      {
+        "name": "Sauce Labs Bike Light",
+        "price": "$9.99",
+        "location": {
+          "x": 28,
+          "y": 904
+        },
+        "size": {
+          "height": 341,
+          "width": 1025
+        }
+      },
+      {
+        "name": "Sauce Labs Bolt T-Shirt",
+        "price": "$15.99",
+        "location": {
+          "x": 28,
+          "y": 1300
+        },
+        "size": {
+          "height": 341,
+          "width": 1025
+        }
+      },
+      {
+        "name": "Sauce Labs Fleece Jacket",
+        "price": "$49.99",
+        "location": {
+          "x": 28,
+          "y": 1696
+        },
+        "size": {
+          "height": 341,
+          "width": 1025
+        }
+      }
+    ]
+  },
+  "catalog_after": {
+    "Sauce Labs Backpack": "$29.99",
+    "Sauce Labs Bike Light": "$9.99",
+    "Sauce Labs Bolt T-Shirt": "$15.99",
+    "Sauce Labs Fleece Jacket": "$49.99",
+    "Sauce Labs Onesie": "$7.99",
+    "Test.allTheThings() T-Shirt (Red)": "$15.99"
+  }
+}

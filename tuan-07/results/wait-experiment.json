@@ -1,0 +1,16 @@
+[
+  {
+    "use_wait": false,
+    "products_visible": true,
+    "error": null,
+    "seconds": 0.954,
+    "session_id": "cc4ac18b-0b9f-4a0f-8c94-85f2039564d3"
+  },
+  {
+    "use_wait": true,
+    "products_visible": true,
+    "error": null,
+    "seconds": 0.953,
+    "session_id": "86648d41-fd1e-40d5-9c41-ce14569ba47b"
+  }
+]

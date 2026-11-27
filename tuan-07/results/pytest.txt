@@ -1,0 +1,37 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.4, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\.venv-app\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2
+collecting ... collected 3 items
+
+tuan-07/test_toggle_view.py::test_tc01_grid_to_list
+SESSION: 085b5fac-e9c9-40a8-a6f2-339718989307
+Setup layout: GRID
+BEFORE: GRID, {'Sauce Labs Backpack': '$29.99', 'Sauce Labs Bike Light': '$9.99', 'Sauce Labs Bolt T-Shirt': '$15.99', 'Sauce Labs Fleece Jacket': '$49.99', 'Sauce Labs Onesie': '$7.99', 'Test.allTheThings() T-Shirt (Red)': '$15.99'}
+PASS: GRID -> LIST, đủ 6 sản phẩm, dữ liệu giữ nguyên.
+Evidence: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week07-integration\20261127-155440\tc01
+PASSEDSession closed.
+
+tuan-07/test_toggle_view.py::test_tc02_list_to_grid
+SESSION: 0ba5bdcc-bc45-4859-a088-96f03c5d1536
+Setup layout: GRID
+BEFORE: LIST, {'Sauce Labs Backpack': '$29.99', 'Sauce Labs Bike Light': '$9.99', 'Sauce Labs Bolt T-Shirt': '$15.99', 'Sauce Labs Fleece Jacket': '$49.99', 'Sauce Labs Onesie': '$7.99', 'Test.allTheThings() T-Shirt (Red)': '$15.99'}
+TC02 geometry: LIST -> GRID; thẻ cùng hàng, khác cột, chiều rộng giảm.
+Before cards: [{'name': 'Sauce Labs Backpack', 'price': '$29.99', 'location': {'x': 28, 'y': 508}, 'size': {'height': 341, 'width': 1025}}, {'name': 'Sauce Labs Bike Light', 'price': '$9.99', 'location': {'x': 28, 'y': 904}, 'size': {'height': 341, 'width': 1025}}]
+After cards: [{'name': 'Sauce Labs Backpack', 'price': '$29.99', 'location': {'x': 28, 'y': 508}, 'size': {'height': 1126, 'width': 501}}, {'name': 'Sauce Labs Bike Light', 'price': '$9.99', 'location': {'x': 557, 'y': 508}, 'size': {'height': 1126, 'width': 501}}]
+PASS: LIST -> GRID, đủ 6 sản phẩm, dữ liệu giữ nguyên.
+Evidence: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week07-integration\20261127-155521\tc02
+PASSEDSession closed.
+
+tuan-07/test_toggle_view.py::test_tc03_wrong_tap_does_not_toggle
+SESSION: 00557f6e-d3fe-48c9-8946-64a61028237a
+Setup layout: GRID
+TC03: tap PRODUCTS (194, 390); baseline={'Sauce Labs Backpack': '$29.99', 'Sauce Labs Bike Light': '$9.99'}
+PASS: nhấn nhầm giữ GRID và dữ liệu; 6 mẫu / 3.36s
+PASS TC03: nhấn nhầm không Toggle; Toggle thật chuyển LIST.
+Evidence: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week07-tc03\20261127-155602
+PASSEDSession closed.
+
+
+- generated xml file: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week07-integration\final.xml -
+======================== 3 passed in 99.01s (0:01:39) =========================
