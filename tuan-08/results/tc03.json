@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "session_id": "b4c66b5a-1693-48c0-b378-48ae5daf96bf",
+  "before": {
+    "context": "WEBVIEW_com.swaglabsmobileapp",
+    "title": "Selenium",
+    "url": "https://www.selenium.dev/",
+    "contexts_seen": [
+      [
+        "NATIVE_APP",
+        "WEBVIEW_com.swaglabsmobileapp"
+      ]
+    ]
+  },
+  "native_after_switch": "NATIVE_APP",
+  "final_context": "NATIVE_APP",
+  "final_package": "com.swaglabsmobileapp",
+  "session_unchanged": true
+}

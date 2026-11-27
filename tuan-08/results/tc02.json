@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "session_id": "fff3732a-80c1-4c89-a254-1847d0ebcd43",
+  "home": {
+    "context": "WEBVIEW_com.swaglabsmobileapp",
+    "title": "Selenium",
+    "url": "https://www.selenium.dev/",
+    "contexts_seen": [
+      [
+        "NATIVE_APP",
+        "WEBVIEW_com.swaglabsmobileapp"
+      ]
+    ]
+  },
+  "downloads": {
+    "context": "WEBVIEW_com.swaglabsmobileapp",
+    "title": "Downloads | Selenium",
+    "url": "https://www.selenium.dev/downloads/"
+  }
+}

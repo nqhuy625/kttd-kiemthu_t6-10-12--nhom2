@@ -1,0 +1,36 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.4, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\.venv-app\Scripts\python.exe
+cachedir: .pytest_cache
+metadata: {'Python': '3.11.4', 'Platform': 'Windows-10-10.0.26300-SP0', 'Packages': {'pytest': '9.1.1', 'pluggy': '1.7.0'}, 'Plugins': {'html': '4.2.0', 'metadata': '3.1.1'}, 'JAVA_HOME': 'C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\'}
+rootdir: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2
+plugins: html-4.2.0, metadata-3.1.1
+collecting ... collected 3 items
+
+tuan-08/test_webview.py::test_w8_tc01_open_selenium_home
+SESSION: e54e1931-8813-46c3-afbe-8780db63474d
+Setup WebView: WEBVIEW_com.swaglabsmobileapp | Selenium | https://www.selenium.dev/
+PASS W8-TC01: {'context': 'WEBVIEW_com.swaglabsmobileapp', 'title': 'Selenium', 'url': 'https://www.selenium.dev/', 'contexts_seen': [['NATIVE_APP', 'WEBVIEW_com.swaglabsmobileapp']]}
+PASSEDSession closed.
+Evidence: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week08-integration\evidence\20261127-160439-511108-test_w8_tc01_open_selenium_home
+
+tuan-08/test_webview.py::test_w8_tc02_downloads_link
+SESSION: fff3732a-80c1-4c89-a254-1847d0ebcd43
+Setup WebView: WEBVIEW_com.swaglabsmobileapp | Selenium | https://www.selenium.dev/
+PASS W8-TC02: {'context': 'WEBVIEW_com.swaglabsmobileapp', 'title': 'Downloads | Selenium', 'url': 'https://www.selenium.dev/downloads/'}
+PASSEDSession closed.
+Evidence: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week08-integration\evidence\20261127-160457-542488-test_w8_tc02_downloads_link
+
+tuan-08/test_webview.py::test_w8_tc03_return_to_native_products
+SESSION: b4c66b5a-1693-48c0-b378-48ae5daf96bf
+Setup WebView: WEBVIEW_com.swaglabsmobileapp | Selenium | https://www.selenium.dev/
+1. Switch WebView -> NATIVE_APP
+2. Android Back -> WEBVIEW SELECTION
+3. Menu -> ALL ITEMS -> PRODUCTS
+PASS W8-TC03: native, Back, PRODUCTS, same session.
+PASSEDSession closed.
+Evidence: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week08-integration\evidence\20261127-160513-950453-test_w8_tc03_return_to_native_products
+
+
+- generated xml file: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\build\week08-integration\run1.xml -
+- Generated html report: file:///C:/Users/admin/kttd-kiemthu_t6-10-12--nhom2/tuan-08/report.html -
+============================= 3 passed in 54.34s ==============================
