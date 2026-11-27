@@ -15,7 +15,7 @@ TC01 tích hợp bài Vân Anh–Ánh Nguyệt. TC02 tích hợp bài Thanh Hi�
 
 ## Chạy demo
 
-Mở repository trong VS Code. Khởi động emulator và Appium theo [hướng dẫn môi trường](../tuan-06/NguyenQuangHuy/DEMO_MANUAL.md). Cần ADB thấy emulator-5554 ở trạng thái device, Android boot hoàn tất và Appium sẵn sàng tại http://127.0.0.1:4723.
+Mở repository trong VS Code. Khởi động emulator và Appium theo [hướng dẫn môi trường](DEMO_TC03_HUY.md). Cần ADB thấy emulator-5554 ở trạng thái device, Android boot hoàn tất và Appium sẵn sàng tại http://127.0.0.1:4723.
 
 ```powershell
 Set-Location 'C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2'

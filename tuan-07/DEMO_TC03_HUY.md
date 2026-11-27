@@ -4,7 +4,7 @@
 
 TC03 là tình huống thao tác sai vị trí: tap tiêu đề PRODUCTS thay vì Toggle. Kỳ vọng giữ Grid, giữ tên–giá sản phẩm, không điều hướng; sau đó Toggle thật vẫn chuyển List. Không kỳ vọng alert hoặc thông báo lỗi. Timeline cho phép trường hợp thao tác sai; nếu giảng viên yêu cầu định nghĩa Negative khác, cần xác nhận cách phân loại.
 
-Nhánh làm việc `week-07` được tạo từ `week-06` để kế thừa toàn bộ bài đã nộp. Không chỉnh sửa file tuần 6. Ngày 27/11/2026 đã tích hợp thêm TC01/TC02. Hướng dẫn này dành riêng cho TC03; chạy cả bộ và xem phần còn thiếu trong README.md và INTEGRATION_REVIEW.md.
+Nhánh nộp `week-07` chứa thư mục bài `tuan-07`. Ngày 27/11/2026 đã tích hợp TC01/TC02. Hướng dẫn này dành riêng cho TC03; chạy cả bộ và xem phần còn thiếu trong README.md và INTEGRATION_REVIEW.md.
 
 ## Mở VS Code và ba terminal PowerShell
 
