@@ -92,10 +92,6 @@ Cuối test ứng dụng ở List là đúng. Lần chạy sau tự chuyển Lis
 - Polling lấy mẫu không bảo đảm phát hiện mọi thay đổi tức thời giữa hai mẫu; ghi rõ số mẫu và thời gian thực tế trong JSON.
 - `wait_snapshot()` được dùng cho giai đoạn chuyển bố cục, cho phép tìm lại phần tử khi giao diện đang dựng lại. Hành vi retry này không áp dụng để che lỗi trong giai đoạn quan sát trạng thái không đổi.
 
-## Lời trình bày khoảng một phút
-
-“Em phụ trách TC03, kiểm tra thao tác nhấn nhầm ngoài Toggle. Chương trình tự chuẩn bị Grid và lưu tên, giá hai sản phẩm đầu. Sau đó tìm tiêu đề PRODUCTS bằng XPath, tính tâm tiêu đề và tap vào đó. Trong ít nhất ba giây, chương trình kiểm tra lặp để xác nhận vẫn Grid, dữ liệu không đổi và vẫn trong Swag Labs. Tiếp theo em nhấn Toggle thật và xác nhận List xuất hiện. Như vậy nhấn nhầm không làm đổi chế độ, còn chức năng Toggle vẫn hoạt động. Kết quả pytest báo một test đạt, mã thoát bằng không và session được đóng.”
-
 ## Khi gặp lỗi và cách dừng
 
 - Kết nối bị từ chối: kiểm tra Appium Terminal 2.
@@ -106,6 +102,3 @@ Cuối test ứng dụng ở List là đúng. Lần chạy sau tự chuyển Lis
 - Màu đỏ do assertion: đó là FAIL thật; đọc traceback và `result.json`. Lỗi dọn session cũng làm pytest báo lỗi.
 - Chờ pytest hoàn tất. Dừng Appium foreground bằng Ctrl+C ở Terminal 2; đóng Emulator khi không dùng. Không kết thúc toàn bộ Node.
 
-## Bàn giao cho nhóm
-
-Bản tích hợp ngày 27/11/2026 dùng chung `snapshot()` cho cả ba test. TC01 nhận từ Vân Anh–Ánh Nguyệt, TC02 từ Thanh Hiền. Phần kiểm chứng bố cục TC02 đã được Codex bổ sung theo yêu cầu Huy sau khi gói Khôi Nguyên gửi lệch sang Đăng xuất. `notes.md` là ghi chú kỹ thuật chung theo yêu cầu Huy. Kết quả kiểm chứng mới xem README.md.
