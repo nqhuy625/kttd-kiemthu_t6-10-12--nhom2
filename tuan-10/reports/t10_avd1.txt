@@ -1,0 +1,39 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.4, pytest-9.1.1, pluggy-1.7.0 -- C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\.venv-app\Scripts\python.exe
+cachedir: .pytest_cache
+metadata: {'Python': '3.11.4', 'Platform': 'Windows-10-10.0.26300-SP0', 'Packages': {'pytest': '9.1.1', 'pluggy': '1.7.0'}, 'Plugins': {'html': '4.2.0', 'metadata': '3.1.1'}, 'JAVA_HOME': 'C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot\\'}
+rootdir: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2
+plugins: html-4.2.0, metadata-3.1.1
+collecting ... collected 4 items
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb02_back_hides_checkout_keyboard[avd1] avd1 | emulator-5554 | Android 13 | SESSION: 699adda6-5832-48ad-833f-264e59a60978
+BEFORE: keyboard=True, First Name=Huy
+PASS W9-KB02: keyboard=False, CHECKOUT: INFORMATION, First Name=Huy
+Evidence: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\tuan-10\reports\evidence\avd1\20261212-230906-731922-test_w9_kb02_back_hides_checkout_keyboard
+PASSEDSession closed.
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb01a_tab_moves_focus[avd1] avd1 | emulator-5554 | Android 13 | SESSION: ea14a02c-a08e-4a1c-afa8-202e5a0583fb
+After TAB: test-Username focused=true
+After TAB: test-Password focused=false
+After TAB: test-LOGIN focused=false
+After TAB: keyboard=True
+FAILEDSession closed.
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb01b_enter_hides_login_keyboard[avd1] avd1 | emulator-5554 | Android 13 | SESSION: bea0f369-2c7b-4785-a1a1-4b85faf671ea
+PASSEDSession closed.
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb03_hide_checkout_keyboard[avd1] avd1 | emulator-5554 | Android 13 | SESSION: 6700213d-ccf7-47d9-8ef5-252a77d157c1
+PASSEDSession closed.
+
+
+================================== FAILURES ===================================
+_____________________ test_w9_kb01a_tab_moves_focus[avd1] _____________________
+tuan-10\tests\test_keyboard_week09.py:123: in test_w9_kb01a_tab_moves_focus
+    wait.until(lambda d: d.find_element(*aid('test-Password')).get_attribute('focused') == 'true',
+.venv-app\Lib\site-packages\selenium\webdriver\support\wait.py:121: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: TAB did not move focus to Password
+- generated xml file: C:\Users\admin\kttd-kiemthu_t6-10-12--nhom2\tuan-10\reports\avd1.xml -
+=========================== short test summary info ===========================
+FAILED tuan-10/tests/test_keyboard_week09.py::test_w9_kb01a_tab_moves_focus[avd1]
+=================== 1 failed, 3 passed in 83.61s (0:01:23) ====================
