@@ -1,0 +1,37 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.16, pytest-9.1.1, pluggy-1.6.0 -- D:\Python\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Windows\Downloads\A4_Week10_VanAnh
+collecting ... collected 4 items
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb02_back_hides_checkout_keyboard[avd2] avd2 | emulator-5554 | Android 17 | SESSION: 881e0ce8-df18-4ab3-8300-fa6e16feacdb
+BEFORE: keyboard=True, First Name=Huy
+PASS W9-KB02: keyboard=False, CHECKOUT: INFORMATION, First Name=Huy
+Evidence: C:\Users\Windows\Downloads\A4_Week10_VanAnh\tuan-10\reports\evidence\avd2\20261214-204224-983161-test_w9_kb02_back_hides_checkout_keyboard
+PASSEDSession closed.
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb01a_tab_moves_focus[avd2] avd2 | emulator-5554 | Android 17 | SESSION: 704861fd-5b8c-43e0-a001-6d1ff3f15dba
+After TAB: test-Username focused=true
+After TAB: test-Password focused=false
+After TAB: test-LOGIN focused=false
+After TAB: keyboard=True
+FAILEDSession closed.
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb01b_enter_hides_login_keyboard[avd2] avd2 | emulator-5554 | Android 17 | SESSION: 87f20b96-068b-411f-8c72-46f20fcbccb6
+PASSEDSession closed.
+
+tuan-10/tests/test_keyboard_week09.py::test_w9_kb03_hide_checkout_keyboard[avd2] avd2 | emulator-5554 | Android 17 | SESSION: 0a10c401-41cd-4092-bcf5-356c75362571
+PASSEDSession closed.
+
+
+================================== FAILURES ===================================
+_____________________ test_w9_kb01a_tab_moves_focus[avd2] _____________________
+tuan-10\tests\test_keyboard_week09.py:123: in test_w9_kb01a_tab_moves_focus
+    wait.until(lambda d: d.find_element(*aid('test-Password')).get_attribute('focused') == 'true',
+D:\Python\Lib\site-packages\selenium\webdriver\support\wait.py:121: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message: TAB did not move focus to Password
+- generated xml file: C:\Users\Windows\Downloads\A4_Week10_VanAnh\tuan-10\reports\avd2.xml -
+=========================== short test summary info ===========================
+FAILED tuan-10/tests/test_keyboard_week09.py::test_w9_kb01a_tab_moves_focus[avd2]
+=================== 1 failed, 3 passed in 100.46s (0:01:40) ===================
