@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="13" failures="0" skipped="0" tests="12" time="131.497" timestamp="2026-12-15T15:32:14.569082+07:00" hostname="LAPTOP-SDSV39BG"><testcase classname="tuan-11.tests.test_checkout_keyboard" name="test_kb02_back_hides_checkout_keyboard" time="90.275"><error message="failed on setup with &quot;selenium.common.exceptions.TimeoutException: Message:&quot;">tuan-11\tests\test_checkout_keyboard.py:26: in checkout
+    return CartPage(driver, wait).open_checkout_information()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tuan-11\pages\cart_page.py:52: in open_checkout_information
+    self.open_cart_with_product()
+tuan-11\pages\cart_page.py:37: in open_cart_with_product
+    self.ensure_logged_in()
+tuan-11\pages\cart_page.py:25: in ensure_logged_in
+    self.wait.until(EC.any_of(
+.venv-app\Lib\site-packages\selenium\webdriver\support\wait.py:121: in until
+    raise TimeoutException(message, screen, stacktrace)
+E   selenium.common.exceptions.TimeoutException: Message:</error><error message="failed on teardown with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb.exe: device offline&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb.exe: device offline&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb.exe: device offline&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:36: in driver
+    session.quit()
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:660: in quit
+    self.execute(Command.QUIT)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\appium\webdriver\errorhandler.py:126: in check_response
+    raise exception_class(msg=message, stacktrace=format_stacktrace(stacktrace))
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb.exe: device offline
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb.exe: device offline
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 1'; Command output: adb.exe: device offline
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_checkout_keyboard" name="test_kb03_hide_keyboard_preserves_checkout" time="9.046"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_login" name="test_login_success" time="1.218"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_login_keys" name="test_kb01a_tab_moves_focus_to_password" time="1.174"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_login_keys" name="test_kb01b_enter_hides_login_keyboard" time="1.271"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_products_menu" name="test_w6_menu_open_and_back" time="1.292"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_toggle" name="test_toggle[tc01_grid_to_list]" time="1.191"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_toggle" name="test_toggle[tc02_list_to_grid]" time="1.150"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_toggle" name="test_tc03_wrong_tap_does_not_toggle" time="1.123"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_webview" name="test_w8_tc01_open_selenium_home" time="1.886"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at Socket.&lt;anonymous&gt; (node:internal/child_process:498:11)&#10;    at Socket.emit (node:events:514:28)&#10;    at Pipe.&lt;anonymous&gt; (node:net:362:12)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at Socket.&lt;anonymous&gt; (node:internal/child_process:498:11)
+E       at Socket.emit (node:events:514:28)
+E       at Pipe.&lt;anonymous&gt; (node:net:362:12)</error></testcase><testcase classname="tuan-11.tests.test_webview" name="test_w8_tc02_downloads_link" time="11.310"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at ChildProcess._handle.onexit (node:internal/child_process:306:5)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E       at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at ChildProcess._handle.onexit (node:internal/child_process:306:5)</error></testcase><testcase classname="tuan-11.tests.test_webview" name="test_w8_tc03_return_to_native_products" time="8.121"><error message="failed on setup with &quot;selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;Stacktrace:&#10;UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)&#10;    at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)&#10;The above error is caused by&#10;Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;cmd: Can't find service: settings&#13;&#10;&#10;    at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)&#10;    at ChildProcess.emit (node:events:514:28)&#10;    at maybeClose (node:internal/child_process:1141:16)&#10;    at Socket.&lt;anonymous&gt; (node:internal/child_process:498:11)&#10;    at Socket.emit (node:events:514:28)&#10;    at Pipe.&lt;anonymous&gt; (node:net:362:12)&quot;">tuan-11\conftest.py:32: in driver
+    session = webdriver.Remote(server, options=UiAutomator2Options().load_capabilities(caps))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:260: in __init__
+    super().__init__(
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:296: in __init__
+    self.start_session(capabilities)
+.venv-app\Lib\site-packages\appium\webdriver\webdriver.py:371: in start_session
+    response = self.execute(RemoteCommand.NEW_SESSION, w3c_caps)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv-app\Lib\site-packages\selenium\webdriver\remote\webdriver.py:506: in execute
+    self.error_handler.check_response(response)
+.venv-app\Lib\site-packages\selenium\webdriver\remote\errorhandler.py:232: in check_response
+    raise exception_class(message, screen, stacktrace)
+E   selenium.common.exceptions.WebDriverException: Message: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E   Stacktrace:
+E   UnknownError: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at getResponseForW3CError (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\errors.js:829:36)
+E       at asyncHandler (C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Roaming\npm\node_modules\appium\node_modules\@appium\base-driver\build\lib\protocol\protocol.js:474:77)
+E   The above error is caused by
+E   Error: Error executing adbExec. Original error: 'Command ''C:\Users\admin\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\LocalCache\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy'' exited with code 20'; Command output: cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E   cmd: Can't find service: settings
+E
+E       at ChildProcess.&lt;anonymous&gt; (file:///C:/Users/admin/.appium/node_modules/appium-uiautomator2-driver/node_modules/teen_process/build/esm/lib/exec.js:109:43)
+E       at ChildProcess.emit (node:events:514:28)
+E       at maybeClose (node:internal/child_process:1141:16)
+E       at Socket.&lt;anonymous&gt; (node:internal/child_process:498:11)
+E       at Socket.emit (node:events:514:28)
+E       at Pipe.&lt;anonymous&gt; (node:net:362:12)</error></testcase></testsuite></testsuites>

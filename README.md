@@ -1,3 +1,3 @@
-# Nhóm A4 – Tuần 10
+# Nhóm A4 – Tuần 11
 
-[Xem hướng dẫn chạy trên hai AVD](tuan-10/README.md).
+[Xem bài Page Object và hướng dẫn chạy](tuan-11/README.md).
