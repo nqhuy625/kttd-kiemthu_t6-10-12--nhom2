@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+backups/
+*.mbz
+__pycache__/
+*.pyc
+.venv/
+.venv-app/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+*.log
+reports/generated/

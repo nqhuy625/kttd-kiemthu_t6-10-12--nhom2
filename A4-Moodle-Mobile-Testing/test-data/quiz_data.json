@@ -1,0 +1,25 @@
+{
+  "quiz_name": "A4 - Quiz E2E",
+  "maximum_grade": 10,
+  "passing_grade": 5,
+  "expected_grade": 10,
+  "expected_attempt_state": "Finished",
+  "expected_activity_completion": true,
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What does SRS stand for?",
+      "correct_answer": "Software Requirements Specification"
+    },
+    {
+      "id": "Q02",
+      "question": "Which testing technique examines valid and invalid input groups?",
+      "correct_answer": "Equivalence Partitioning"
+    },
+    {
+      "id": "Q03",
+      "question": "Which tool is used for mobile application automation?",
+      "correct_answer": "Appium"
+    }
+  ]
+}
